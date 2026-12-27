@@ -87,7 +87,32 @@ function initEmail() {
   });
 }
 
+/* resume: any Resume link opens a closable viewer instead of leaving the page */
+function initResume() {
+  const dlg = document.getElementById("resume");
+  if (!dlg || typeof dlg.showModal !== "function") return; // old browsers just follow the link
+  const frame = dlg.querySelector(".cv-frame");
+  const img = dlg.querySelector(".cv-image");
+  const canEmbed = navigator.pdfViewerEnabled && matchMedia("(min-width: 900px)").matches;
+  let loaded = false;
+  const open = (e) => {
+    e.preventDefault();
+    if (!loaded) {
+      if (canEmbed) { frame.src = frame.dataset.src; dlg.classList.add("has-frame"); }
+      else img.src = img.dataset.src;
+      loaded = true;
+    }
+    dlg.showModal();
+    document.body.style.overflow = "hidden";
+  };
+  document.querySelectorAll("[data-resume]").forEach((a) => a.addEventListener("click", open));
+  dlg.querySelector(".cv-close").addEventListener("click", () => dlg.close());
+  dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); }); // backdrop
+  dlg.addEventListener("close", () => { document.body.style.overflow = ""; });
+}
+
 initNav();
+initResume();
 initAvatar();
 initReveal();
 initEmail();

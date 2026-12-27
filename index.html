@@ -29,6 +29,7 @@
       <a href="#work">Work</a>
       <a href="#experience">Experience</a>
       <a href="#events">Events</a>
+          <a href="/HarshitaNagesh_Resume.pdf" data-resume>Resume</a>
     </nav>
     <a class="btn btn-small" href="#contact">Get in touch</a>
   </header>
@@ -47,7 +48,7 @@
         <p class="sub">Computer Science (Cyber Security) at RV College of Engineering · GPA 9.1 · previously at EY.</p>
         <div class="cta">
           <a class="btn" href="#work">See my work</a>
-          <a class="btn btn-line" href="https://drive.google.com/file/d/1SD3qCzo7VrpSclEsQQOP4N_pQKaK0fwe/view" target="_blank" rel="noopener">Resume ↗</a>
+          <a class="btn btn-line" href="/HarshitaNagesh_Resume.pdf" data-resume>Resume</a>
         </div>
       </div>
 
@@ -212,7 +213,7 @@
 
       <div class="work">
         <a class="proj" href="https://github.com/hash066/dementia" target="_blank" rel="noopener">
-          <div class="proj-type"><span>Dementor</span></div>
+          <img src="/img/dementor-device.webp" width="890" height="556" alt="The Dementor wearable prototype with its wiring and compute unit" loading="lazy" />
           <div>
             <p class="tag">Gemma 4 Good · 4th worldwide</p>
             <h3>Dementor</h3>
@@ -336,7 +337,7 @@
         <a href="https://www.linkedin.com/in/harshita-nagesh/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://x.com/hassh066" target="_blank" rel="noopener">X</a>
         <a href="https://github.com/hash066" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://drive.google.com/file/d/1SD3qCzo7VrpSclEsQQOP4N_pQKaK0fwe/view" target="_blank" rel="noopener">Resume</a>
+        <a href="/HarshitaNagesh_Resume.pdf" target="_blank" rel="noopener" data-resume>Resume</a>
       </div>
     </section>
   </main>
@@ -346,6 +347,21 @@
     <a href="#top">Back to top ↑</a>
   </footer>
 
+  
+  <dialog class="cv" id="resume" aria-labelledby="cv-title">
+    <div class="cv-bar">
+      <h2 class="cv-name" id="cv-title">Resume · Harshita Nagesh</h2>
+      <span class="cv-actions">
+        <a class="btn btn-small btn-line" href="/HarshitaNagesh_Resume.pdf" target="_blank" rel="noopener">Open ↗</a>
+        <a class="btn btn-small" href="/HarshitaNagesh_Resume.pdf" download>Download</a>
+        <button class="cv-close" type="button" aria-label="Close resume">×</button>
+      </span>
+    </div>
+    <div class="cv-view">
+      <iframe class="cv-frame" data-src="/HarshitaNagesh_Resume.pdf#view=FitH&amp;toolbar=0&amp;navpanes=0" title="Harshita Nagesh resume"></iframe>
+      <img class="cv-image" data-src="/img/resume.webp" width="1275" height="1650" alt="Page one of Harshita Nagesh's resume" />
+    </div>
+  </dialog>
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>
