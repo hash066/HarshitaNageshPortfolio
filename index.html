@@ -1,32 +1,351 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Harshita Nagesh | CS Engineering Student Portfolio</title>
-    <meta name="description" content="Portfolio of Harshita Nagesh, CS Engineering student at R.V. College of Engineering. Explore projects in full-stack development, machine learning, and AI." />
-    <meta name="author" content="Harshita Nagesh" />
-    <meta name="keywords" content="computer science, portfolio, full-stack developer, machine learning, AI, R.V. College of Engineering, student developer" />
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Harshita Nagesh · Founder & Engineer</title>
+  <meta name="description" content="Harshita Nagesh: founder of 1FALL (One for All), co-founder of Nova Residency, founder of YouLeft, 4th globally at Google DeepMind's Gemma 4 Good. Computer Science (Cyber Security) at RV College of Engineering, Bengaluru." />
+  <meta name="theme-color" content="#f3efe6" />
+  <meta property="og:title" content="Harshita Nagesh · Founder & Engineer" />
+  <meta property="og:description" content="Co-founder of Nova Residency. Founder of YouLeft. 4th globally at Google DeepMind's Gemma 4 Good." />
+  <meta property="og:image" content="/img/avatar.webp" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" as="image" href="/img/avatar.webp" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" />
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <meta property="og:title" content="Harshita Nagesh | CS Engineering Student Portfolio" />
-    <meta property="og:description" content="Portfolio of Harshita Nagesh, CS Engineering student at R.V. College of Engineering. Explore projects in full-stack development, machine learning, and AI." />
-    <meta property="og:type" content="website" />
+  <header class="nav">
+    <a href="#top" class="logo">Harshita Nagesh</a>
+    <nav aria-label="Sections">
+      <a href="#1fall">1FALL</a>
+          <a href="#recognition">Recognition</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#events">Events</a>
+    </nav>
+    <a class="btn btn-small" href="#contact">Get in touch</a>
+  </header>
 
-    <meta name="twitter:card" content="summary_large_image" />
-  </head>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="kicker">Founder, 1FALL · Engineer · Community builder — Bengaluru</p>
+        <h1 id="hero-title">Harshita<br /><em>Nagesh</em></h1>
+        <p class="lede">
+          I'm building <b>1FALL (One for All)</b>, a fellowship that sends young engineers and designers
+          into communities to co-build fixes that last. Before that I co-founded <b>Nova Residency</b>,
+          ran <b>YouLeft</b> (10 products in 10 weeks) and placed <b>4th worldwide at Google DeepMind's Gemma 4 Good</b>.
+        </p>
+        <p class="sub">Computer Science (Cyber Security) at RV College of Engineering · GPA 9.1 · previously at EY.</p>
+        <div class="cta">
+          <a class="btn" href="#work">See my work</a>
+          <a class="btn btn-line" href="https://drive.google.com/file/d/1SD3qCzo7VrpSclEsQQOP4N_pQKaK0fwe/view" target="_blank" rel="noopener">Resume ↗</a>
+        </div>
+      </div>
 
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-    <script
-        src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/scripts//route-messenger-vite.js"
-       data-target-origin="*"
-        data-message-type="ROUTE_CHANGE"
-        data-include-search-params="true"
-        data-only-in-iframe="true"
-        data-debug="true"
-        data-custom-data='{"appName": "YourApp", "version": "1.0.0", "greeting": "hi"}'
-        defer
-    ></script>
-  </body>
+      <figure class="avatar">
+        <button class="avatar-spin" type="button" aria-label="Spin profile photo">
+          <span class="avatar-ring" aria-hidden="true"></span>
+          <span class="avatar-card">
+            <span class="avatar-face avatar-front">
+              <img src="/img/avatar.webp" width="800" height="800" alt="Portrait of Harshita Nagesh in a black blazer" fetchpriority="high" />
+            </span>
+            <span class="avatar-face avatar-back" aria-hidden="true">HN</span>
+          </span>
+        </button>
+      </figure>
+    </section>
+
+    <!-- PROOF STRIP -->
+    <section class="proof" aria-label="Highlights">
+      <div><b>$10,000</b><span>4th globally, Google DeepMind Gemma 4 Good on Kaggle</span></div>
+      <div><b>₹3,00,000</b><span>Winner, BUILD 2036 at TiE Global Summit</span></div>
+      <div><b>1 / 2,000</b><span>selected from 30,000+ for YC Startup School India</span></div>
+      <div><b>500+</b><span>applicants to Nova Residency's first cohort</span></div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Google DeepMind</span><span>Y Combinator</span><span>EY</span><span>TiE Global</span><span>Anthropic</span><span>Hitachi Energy</span><span>AnitaB.org</span><span>Kalaari Capital</span><span>Nebius</span><span>UC Irvine</span><span>Kaggle</span><span>Hashed Emergent</span>
+        <span>Google DeepMind</span><span>Y Combinator</span><span>EY</span><span>TiE Global</span><span>Anthropic</span><span>Hitachi Energy</span><span>AnitaB.org</span><span>Kalaari Capital</span><span>Nebius</span><span>UC Irvine</span><span>Kaggle</span><span>Hashed Emergent</span>
+      </div>
+    </div>
+
+    <!-- RECOGNITION -->
+    <section class="fall" id="1fall" aria-labelledby="fall-title">
+      <div class="fall-head">
+        <p class="tag">Now building · Founder</p>
+        <h2 id="fall-title">1FALL <em>One for All</em></h2>
+        <p class="fall-lede">A fellowship where young engineers and designers travel to communities that invite them,
+          live there, and build one affordable, repairable fix with the people. Then they come back
+          to make sure it still works.</p>
+      </div>
+      <ol class="fall-steps">
+        <li><span>01</span><h3>Invited</h3><p>Teams only go where a community asks them to, and start by listening.</p></li>
+        <li><span>02</span><h3>Co-build</h3><p>One affordable, repairable fix, built with the people, handed to a local maintainer.</p></li>
+        <li><span>03</span><h3>Verify</h3><p>Checked again at 30 and 90 days, before anything scales.</p></li>
+        <li><span>04</span><h3>Launchpad</h3><p>Strong student and hackathon prototypes get taken to real users.</p></li>
+      </ol>
+      <p class="fall-note">First field missions are being planned in Karnataka. <a href="#contact">Want to host, mentor or fund a mission? Get in touch →</a></p>
+    </section>
+
+    <section class="block" id="recognition" aria-labelledby="rec-title">
+      <header class="block-head">
+        <p class="num">01</p>
+        <h2 id="rec-title">Recognition</h2>
+        <p>Competitions, selections and awards, most recent first.</p>
+      </header>
+
+      <div class="awards">
+        <article class="award award-xl">
+          <img src="/img/dementor.webp" width="900" height="1032" alt="Dementor, a wearable dementia-care device" loading="lazy" />
+          <div class="award-body">
+            <p class="tag">2026 · Google DeepMind × Kaggle</p>
+            <h3>4th worldwide, Gemma 4 Good</h3>
+            <p>Won $10,000 for Dementor, an offline wearable that helps people with dementia get through the day without confusion.</p>
+          </div>
+        </article>
+
+        <article class="award award-tall">
+          <img src="/img/build2036.webp" width="1000" height="1333" alt="Harshita on stage with the BUILD 2036 winner's cheque" loading="lazy" />
+          <div class="award-body">
+            <p class="tag">2026 · TiE Global Summit</p>
+            <h3>Winner, BUILD 2036</h3>
+            <p>₹3 lakh for Kavach, which stops UPI scams mid-call.</p>
+          </div>
+        </article>
+
+        <article class="award">
+          <img src="/img/visisonics.webp" width="1100" height="835" alt="Visisonics AI'26 trophy and certificates" loading="lazy" />
+          <div class="award-body">
+            <p class="tag">2026 · Judged by Hitachi Energy R&amp;D</p>
+            <h3>2nd place, Visisonics AI'26</h3>
+          </div>
+        </article>
+
+        <article class="award">
+          <img src="/img/mvj.webp" width="1000" height="1135" alt="Harshita receiving first place at the MVJ project expo" loading="lazy" />
+          <div class="award-body">
+            <p class="tag">2025 · MVJ College of Engineering</p>
+            <h3>1st of 150+ teams, Project Expo</h3>
+          </div>
+        </article>
+
+        <article class="award award-wide">
+          <img src="/img/google.webp" width="1200" height="900" alt="Harshita's team in front of the Google Cloud logo" loading="lazy" />
+          <div class="award-body">
+            <p class="tag">2025 · Google</p>
+            <h3>Top 15 of 10,000+ teams, Agentic AI Hackathon</h3>
+            <p>Appreciation Award, ranked among the top 15 teams worldwide.</p>
+          </div>
+        </article>
+
+        <ul class="award-list">
+          <li><span>2025</span><b>Y Combinator Startup School India</b> Selected, 1 of 2,000 from 30,000+</li>
+          <li><span>2025</span><b>Hashed Emergent × Tether Founders Brunch</b> One of 25 AI founders in India</li>
+          <li><span>2025</span><b>Blockquest Hackathon</b> Runner-up, with mentorship from Solana</li>
+          <li><span>2024</span><b>Bishop Cotton Girls' School</b> Best Prefect · School Merit Rank 2</li>
+          <li><span>2022</span><b>High School Moms</b> Top 50 business interns nationwide</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- LEADERSHIP -->
+    <section class="block dark" id="leadership" aria-labelledby="lead-title">
+      <header class="block-head">
+        <p class="num">02</p>
+        <h2 id="lead-title">Leadership</h2>
+        <p>Rooms I've built for other people.</p>
+      </header>
+
+      <div class="lead">
+        <article class="lead-main">
+          <p class="tag">Co-founder · Apr – Sep 2026</p>
+          <h3>Nova Residency</h3>
+          <p>India's first women-only startup hacker house. With two co-founders I picked 8 residents from 500+ applicants for a week of building at Zo House, Bengaluru, and raised ₹5 lakh in sponsorship.</p>
+          <ul class="facts">
+            <li><b>500+</b> applicants</li>
+            <li><b>₹5L</b> raised</li>
+            <li><b>30</b> women at the closing buildathon</li>
+          </ul>
+          <p class="backers">Backed by Anthropic · Kalaari Capital · Nebius · Red Bull · Sattva Group · AI Grants India · Contentstack</p>
+          <p>We closed the week with the <b>Nova × CCCL Buildathon</b>, an official Claude Community event sponsored by Anthropic, and hosted a Nebius Token Factory run at RVCE.</p>
+        </article>
+
+        <div class="lead-side">
+          <article>
+            <p class="tag">Founder · Mar – Aug 2026</p>
+            <h3>YouLeft</h3>
+            <p>An independent product lab. Shipped a new product every Saturday for <b>10 weeks straight</b>, got 100+ waitlist signups in 6 days, and pitched to Campus Fund.</p>
+            <a href="https://youleft.site" target="_blank" rel="noopener">youleft.site ↗</a>
+          </article>
+          <article>
+            <p class="tag">Co-host · 2026</p>
+            <h3>Oddly</h3>
+            <p>A wearable-tech fashion show in Bengaluru where the clothes move, glow and talk back.</p>
+            <a href="https://oddly.fit" target="_blank" rel="noopener">oddly.fit ↗</a>
+          </article>
+          <article>
+            <p class="tag">RVCE · 2024 – now</p>
+            <h3>Campus</h3>
+            <p>Coding Club RVCE (web-dev bootcamp for 130+ first-years), Design &amp; Media at ACCELERATE RVCE, E-Cell, GDG and the WiC Insider Circle.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="block" id="work" aria-labelledby="work-title">
+      <header class="block-head">
+        <p class="num">03</p>
+        <h2 id="work-title">Selected work</h2>
+        <p>A few I'm proudest of. Everything else is on GitHub.</p>
+      </header>
+
+      <div class="work">
+        <a class="proj" href="https://github.com/hash066/dementia" target="_blank" rel="noopener">
+          <div class="proj-type"><span>Dementor</span></div>
+          <div>
+            <p class="tag">Gemma 4 Good · 4th worldwide</p>
+            <h3>Dementor</h3>
+            <p>Offline, on-device AI wearable for dementia care. Nothing leaves the room.</p>
+          </div>
+        </a>
+        <a class="proj" href="https://github.com/hash066/Cerberus" target="_blank" rel="noopener">
+          <img src="/img/cerberus.webp" width="900" height="900" alt="" loading="lazy" />
+          <div>
+            <p class="tag">Go · libp2p · WebAssembly</p>
+            <h3>Cerberus</h3>
+            <p>Pools scattered laptops and phones into one cluster that can run models none of them could alone.</p>
+          </div>
+        </a>
+        <a class="proj" href="https://siliconsmith.vercel.app" target="_blank" rel="noopener">
+          <img src="/img/siliconsmith.webp" width="1100" height="767" alt="" loading="lazy" />
+          <div>
+            <p class="tag">Nebius × NVIDIA Hackathon</p>
+            <h3>SiliconSmith</h3>
+            <p>Agents that design hardware and prove it works. pip package, CLI and MCP server.</p>
+          </div>
+        </a>
+        <a class="proj" href="https://github.com/hash066/axys_meta" target="_blank" rel="noopener">
+          <img src="/img/axys.webp" width="1100" height="911" alt="" loading="lazy" />
+          <div>
+            <p class="tag">Built on Meta's models</p>
+            <h3>Axys</h3>
+            <p>A voice note and a product photo become a website, reel and caption for small sellers.</p>
+          </div>
+        </a>
+        <div class="proj">
+          <img src="/img/genesis.webp" width="1200" height="524" alt="" loading="lazy" />
+          <div>
+            <p class="tag">Meta VR Start · Quest 3</p>
+            <h3>Genesis Table</h3>
+            <p>Sketch on a pad, talk, and your laptop builds a game you play with your hands in mixed reality.</p>
+          </div>
+        </div>
+        <a class="proj proj-more" href="https://github.com/hash066?tab=repositories" target="_blank" rel="noopener">
+          <p class="tag">GitHub · hash066</p>
+          <h3>40+ more projects <span>↗</span></h3>
+          <p>Kavach, KubePilot, Stoop, Splay, Morph, PhytoGuard, ShowdUp and the rest of the YouLeft builds.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="block" id="experience" aria-labelledby="exp-title">
+      <header class="block-head">
+        <p class="num">04</p>
+        <h2 id="exp-title">Experience</h2>
+        <p>Engineering, research, and social media &amp; growth.</p>
+      </header>
+
+      <ol class="exp">
+        <li>
+          <span class="when">Sep – Dec 2025</span>
+          <div><h3>EY <small>Web Development &amp; AI Intern</small></h3>
+          <p>Built a secure FastAPI backend with AES-256 encryption and multi-tenant isolation, a RAG service (LangChain, Pinecone, Llama 3 70B) that drafts business-continuity policies, and role-based access on Active Directory.</p></div>
+        </li>
+        <li>
+          <span class="when">Jul – Aug 2025</span>
+          <div><h3>Opportive <small>Data Science &amp; Analytics Intern</small></h3>
+          <p>LSTM sentiment model and a BERT question-answering system fine-tuned on SQuAD.</p></div>
+        </li>
+        <li>
+          <span class="when">Mar 2023 – Jan 2024</span>
+          <div><h3>HealthUnity, Palo Alto <small>Web Developer &amp; Social Media Outreach</small></h3>
+          <p>Ran social media and content, built a custom WordPress theme and turned Figma designs into the live site.</p></div>
+        </li>
+        <li>
+          <span class="when">Jul – Sep 2023</span>
+          <div><h3>UC Irvine, STAR Labs <small>Research Intern</small></h3>
+          <p>Literature review and UX recommendations for VR learning tools for autistic children.</p></div>
+        </li>
+        <li>
+          <span class="when">Jul 2023</span>
+          <div><h3>Girls Who Code <small>Game Designer</small></h3>
+          <p>Built three browser games that teach coding concepts.</p></div>
+        </li>
+        <li>
+          <span class="when">May – Jul 2023</span>
+          <div><h3>Incognito Blueprints · Prayoga <small>Research Intern</small></h3>
+          <p>An Arduino + EEG early-warning prototype, and lab work isolating plant compounds for anti-obesity research.</p></div>
+        </li>
+      </ol>
+
+      <div class="skills">
+        <div><h4>Engineering</h4><p>Python, TypeScript, Go, Java, C · React, Next.js, FastAPI, Node · Docker, Kubernetes, GCP, AWS Bedrock</p></div>
+        <div><h4>AI / ML</h4><p>PyTorch, LangChain, RAG, QLoRA fine-tuning with Unsloth, BERT, CLIP, on-device models</p></div>
+        <div><h4>Growth &amp; media</h4><p>Social media management, content and launch posts, community building, event hosting, sponsorships, design</p></div>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section class="block" id="events" aria-labelledby="ev-title">
+      <header class="block-head">
+        <p class="num">05</p>
+        <h2 id="ev-title">In the room</h2>
+        <p>Conferences and summits I was invited to.</p>
+      </header>
+
+      <div class="gallery">
+        <figure class="g-wide"><img src="/img/yc-stage.webp" width="817" height="620" alt="Y Combinator Startup School India stage" loading="lazy" /><figcaption><b>Y Combinator Startup School India</b> Bengaluru · 2025</figcaption></figure>
+        <figure class="g-tall"><img src="/img/yc-team.webp" width="519" height="697" alt="Harshita with friends at YC Startup School India" loading="lazy" /><figcaption><b>Representing YouLeft</b> at YC Startup School</figcaption></figure>
+        <figure class="g-tall"><img src="/img/ghci.webp" width="900" height="1200" alt="Harshita at the AnitaB.org Grace Hopper Celebration India" loading="lazy" /><figcaption><b>Grace Hopper Celebration India</b> AnitaB.org · GHCI '25</figcaption></figure>
+        <figure class="g-wide"><img src="/img/ids.webp" width="765" height="533" alt="Harshita with attendees at India Digital Summit" loading="lazy" /><figcaption><b>India Digital Summit</b> Panels on AI &amp; digital policy</figcaption></figure>
+      </div>
+      <p class="also">Also: Hashed Emergent × Tether Founders Brunch · The Void · Hermes Agent Buildathon · Nova × CCCL Buildathon (host)</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Let's build something.</h2>
+      <p>Open to internships, collaborations, speaking and community partnerships.</p>
+      <button class="email" type="button" data-email="harshitanagesh4@gmail.com">
+        <span class="email-text">harshitanagesh4@gmail.com</span>
+        <span class="email-hint">click to copy</span>
+      </button>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/harshita-nagesh/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/hassh066" target="_blank" rel="noopener">X</a>
+        <a href="https://github.com/hash066" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://drive.google.com/file/d/1SD3qCzo7VrpSclEsQQOP4N_pQKaK0fwe/view" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© 2026 Harshita Nagesh · Bengaluru</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
 </html>
